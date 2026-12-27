@@ -5,7 +5,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <StartupObject>LeetCodeVang.PermutationInString</StartupObject>
+    <StartupObject>LeetCodeVang.BoatsToSavePeople</StartupObject>
   </PropertyGroup>
 
 </Project>
